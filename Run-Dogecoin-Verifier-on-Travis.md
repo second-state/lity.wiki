@@ -1,5 +1,3 @@
-# Run Dogecoin Verifier on Travis
-
 Dogecoin verifier is a smart contract on Travis to verify correctness of Dogecoin block header and its pow hash. There is a step by step tutorial for running Dogecoin verifier on Travis locally.
 
 ### Install lity branch of Travis
